@@ -3,15 +3,16 @@
 [ARCTIC.png](#arcticpng) | [BCODMO.png](#bcodmopng) | [CDL.png](#cdlpng)
 [CLOEBIRD.png](#cloebirdpng) | [DFC.png](#dfcpng) | [DRYAD.png](#dryadpng)
 [EDACGSTORE.png](#edacgstorepng) | [EDORA.png](#edorapng) | [ESA.png](#esapng)
-[GLEON.png](#gleonpng) | [GOA.png](#goapng) | [IARC.png](#iarcpng)
-[IOE.png](#ioepng) | [KNB.png](#knbpng) | [KUBI.png](#kubipng)
-[LTER.png](#lterpng) | [LTER_EUROPE.png](#lter_europepng) | [NCEI.png](#nceipng)
-[NEON.png](#neonpng) | [NKN.png](#nknpng) | [NMEPSCOR.png](#nmepscorpng)
-[NRDC.png](#nrdcpng) | [ONEShare.png](#onesharepng) | [ORNLDAAC.png](#ornldaacpng)
-[PISCO.png](#piscopng) | [PPBIO.png](#ppbiopng) | [RD2R.png](#rd2rpng)
-[RGD.png](#rgdpng) | [SANPARKS.png](#sanparkspng) | [SEAD.png](#seadpng)
-[TDAR.png](#tdarpng) | [TERN.png](#ternpng) | [TFRI.png](#tfripng)
-[USANPN.png](#usanpnpng) | [USGS_SDC.png](#usgs_sdcpng) | [US_MPC.png](#us_mpcpng)
+[GLEON.png](#gleonpng) | [GOA.png](#goapng) | [GRIIDC.png](#griidcpng)
+[IARC.png](#iarcpng) | [IOE.png](#ioepng) | [KNB.png](#knbpng)
+[KUBI.png](#kubipng) | [LTER.png](#lterpng) | [LTER_EUROPE.png](#lter_europepng)
+[NCEI.png](#nceipng) | [NEON.png](#neonpng) | [NKN.png](#nknpng)
+[NMEPSCOR.png](#nmepscorpng) | [NRDC.png](#nrdcpng) | [ONEShare.png](#onesharepng)
+[ORNLDAAC.png](#ornldaacpng) | [PISCO.png](#piscopng) | [PPBIO.png](#ppbiopng)
+[RD2R.png](#rd2rpng) | [RGD.png](#rgdpng) | [SANPARKS.png](#sanparkspng)
+[SEAD.png](#seadpng) | [TDAR.png](#tdarpng) | [TERN.png](#ternpng)
+[TFRI.png](#tfripng) | [USANPN.png](#usanpnpng) | [USGS_SDC.png](#usgs_sdcpng)
+[US_MPC.png](#us_mpcpng) | [](#) | [](#)
 ## ARCTIC.png
 
 File Size: 14 kB
@@ -109,6 +110,15 @@ File Size: 14 kB
 Image Dimensions: 125x45
 
 ![](https://raw.githubusercontent.com/DataONEorg/member-node-info/master/production/graphics/web/GOA.png)
+
+---
+## GRIIDC.png
+
+File Size: 21 kB
+
+Image Dimensions: 125x91
+
+![](https://raw.githubusercontent.com/DataONEorg/member-node-info/master/production/graphics/web/GRIIDC.png)
 
 ---
 ## IARC.png
